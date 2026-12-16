@@ -18,3 +18,4 @@ print(total)
 ## Output
 ![alt text](sum_list.png)
 ## Result
+Thus, the Python program to calculate the sum of all elements in a list was executed successfully and the output was verified.
