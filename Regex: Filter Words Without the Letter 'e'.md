@@ -27,3 +27,4 @@ print(l1)
 ## Output
 ![alt text](regex_no_e.png)
 ## Result
+Thus, the Python program to filter out words without the letter 'e' using regular expressions was executed successfully and the output was verified.
